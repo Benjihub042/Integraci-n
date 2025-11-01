@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body.layout {
+  background-color: #808080; /* gris claro del edificio */
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  color: #1b1b1b;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Header y Footer con azul institucional */
+.layout__header,
+.layout__footer {
+  background-color: #005f99;
+  color: #ffffff;
+}
+
+/* Nav, Main y Aside con blanco y celeste */
+.layout__nav,
+.layout__main,
+.layout__aside {
+  background-color: #ffffff;
+}
+
+/* Botones y acentos con amarillo */
+.main__button {
+  background-color: #f9c74f;
+  color: #005f99;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.main__button:hover {
+  background-color: #90e0ef; /* celeste agua */
+}
+
+/* Navegación */
+.nav__item a {
+  text-decoration: none;
+  color: #005f99;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.main__section {
+  text-align: center;
+}
+
+.main__text {
+  text-align: center;
+} 
+
+.main__title {
+  font-size: 2rem; /* antes era 1.5rem */
+  text-align: center;
+  margin-bottom: 10px;
+  color: #005f99; /* azul institucional */
+}
+
+.main__text {
+  font-size: 1.2rem; /* antes era 1rem */
+  text-align: center;
+  line-height: 1.6;
+}
+
+.nav__item a:hover {
+  color: #f9c74f;
+}
+
+.nav__item--active a {
+  color: #f9c74f;
+  border-bottom: 2px solid #f9c74f;
+}
+
+/* Formulario más compacto */
+.main__form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  gap: 10px;
+}
+
+.main__label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.main__input,
+.main__textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.main__textarea {
+  resize: vertical;
+  min-height: 100px;
+  max-height: 200px;
+}
+
+.main__button {
+  background-color: #26eb30;
+  color: #ffffff;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.main__button:hover {
+  background-color: #90e0ef;
+}
+
+/* Galería */
+.main__gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.main__image {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.main__gallery-item {
+  text-align: center;
+  max-width: 250px;
+}
+
+.main__caption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #ffd369;
+}
+

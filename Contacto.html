@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="layout">
+
+    <header class="layout__header">
+        <h1 class="header__title">Mi Sitio Web</h1>
+    </header>
+
+    <nav class="layout__nav nav">
+        <ul class="nav__list">
+            <li class="nav__item"><a href="index.html">Inicio</a></li>
+            <li class="nav__item nav__item--active"><a href="contacto.html">Contacto</a></li>
+            <li class="nav__item"><a href="galeria.html">Galería</a></li>
+        </ul>
+    </nav>
+
+    <main class="layout__main main">
+        <section class="main__section">
+            <h2 class="main__title">Contacto</h2>
+            <form class="main__form" action="#" method="post">
+            <label class="main__label" for="nombre">Nombre:</label><br />
+            <input class="main__input" type="text" id="nombre" name="nombre" required /><br /><br />
+
+            <label class="main__label" for="email">Email:</label><br />
+            <input class="main__input" type="email" id="email" name="email" required /><br /><br />
+
+            <label class="main__label" for="mensaje">Mensaje:</label><br />
+            <textarea class="main__textarea" id="mensaje" name="mensaje" rows="5" required></textarea><br /><br />
+
+            <button class="main__button" type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <aside class="layout__aside aside">
+        <h3 class="aside__title">Información</h3>
+        <ul class="aside__list">
+            <li class="aside__item">Horario: Lun a Vie, 8 a 18 hs</li>
+            <li class="aside__item">Email: contacto@misitioweb.com</li>
+        </ul>
+    </aside>
+
+    <footer class="layout__footer footer">
+        <p class="footer__text">© 2025 Mi Sitio Web</p>
+    </footer>
+
+</body>
+</html>
